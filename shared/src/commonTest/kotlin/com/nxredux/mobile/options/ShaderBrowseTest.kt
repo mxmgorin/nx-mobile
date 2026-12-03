@@ -39,12 +39,12 @@ class ShaderBrowseTest {
     }
 
     @Test fun single_file_shaders_and_the_slang_folders_are_sorted_by_what_they_do() {
-        val all = listOf("glsl/crt-mini.glsl", "glsl/dmg-perfect.glsl", "glsl/sharp-shimmerless-grid.glsl", "nx/grid.glslp",
+        val all = listOf("glsl/crt-mini.glsl", "nx/crt-even.glslp", "glsl/dmg-perfect.glsl", "glsl/sharp-shimmerless-grid.glsl", "nx/grid.glslp",
             "glsl/pixel_art_AA.glsl", "glsl/stock.glsl", "glsl/waterpaint.glsl", "glsl/unflat-mini.glsl", "glsl/new-one.glsl",
             "slang/scanlines/scanline.slangp", "slang/pixel-art-scaling/pixellate.slangp", "slang/anti-aliasing/aa-shader-4.0.slangp",
             "slang/handheld/retro-v2.slangp")
         fun names(group: String) = ShaderBrowse.entries(all, group).map { it.label }
-        assertEquals(listOf("CRT Mini", "Scanline"), names("@CRT"))
+        assertEquals(listOf("CRT Even", "CRT Mini", "Scanline"), names("@CRT"))
         assertEquals(listOf("DMG Perfect", "Grid", "Retro v2", "Sharp Shimmerless Grid"), names("@Handheld"))
         assertEquals(listOf("AA Shader 4.0", "Pixel Art AA", "Pixellate", "Stock"), names("@Smoothing"))
         assertEquals(listOf("New One", "Unflat Mini", "Waterpaint"), names("@Effects"))

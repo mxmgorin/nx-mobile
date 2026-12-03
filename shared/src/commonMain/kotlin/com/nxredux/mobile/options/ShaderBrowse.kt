@@ -24,7 +24,7 @@ object ShaderBrowse {
     )
     /** The single-file shaders (the nx-redux layout's `glsl/`, and `nx/`) by effect; one not listed here is an effect. */
     private val SINGLE = mapOf(
-        "CRT" to setOf("crt-mini", "crt-perfect", "line"),
+        "CRT" to setOf("crt-even", "crt-mini", "crt-perfect", "line"),
         "Handheld" to setOf("lcd-mini", "lcd-perfect", "dmg-mini", "dmg-perfect", "sharp-shimmerless-grid", "sharp-shimmerless-subpixel-vrgb", "grid"),
         "Smoothing" to setOf("pixel_art_aa", "pixel-perfect", "fast-sharpen", "stock"),
     )

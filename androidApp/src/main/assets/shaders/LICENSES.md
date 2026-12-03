@@ -41,6 +41,10 @@ Ports of LibretroDroid's built-in shaders (GPL-3.0, Filippo Scognamiglio; from t
 - `nx/line.glsl`, `nx/line.glslp`: the CRT shader ("Line")
 - `nx/grid.glsl`, `nx/grid.glslp`: the LCD shader ("Grid")
 
+Written for NX Redux (GPL-3.0):
+
+- `nx/crt-even.glsl`, `nx/crt-even.glslp`: scanlines and an aperture grille at any scale ("CRT Even")
+
 A slang port of nx-redux's `glsl/lcd3x.glsl` (public domain, Gigaherz), its maths unchanged, with the two
 brightness constants as parameters:
 
