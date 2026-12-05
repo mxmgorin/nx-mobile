@@ -222,7 +222,7 @@ internal class GameActivity : ComponentActivity(), GameInputHost, PadLayoutHost,
         const val EXTRA_FOLDER_URI = "folder_uri"    // the folder holding the content (RetroAchievements hashes a sheet's files); "" = unknown
         const val EXTRA_LOAD_MODE = "load_mode"      // "FILE_DESCRIPTOR" | "REAL_PATH"
         const val EXTRA_OPTIONS = "options"          // array of "key=value"
-        const val EXTRA_RESUME_SLOT = "resume_slot"  // Int save slot to load after start (0..7, 9 = auto); absent = fresh
+        const val EXTRA_RESUME_SLOT = "resume_slot"  // Int save slot to load after start (a manual disk slot, 9 = auto); absent = fresh
         const val EXTRA_COMPANION_NAMES = "companion_names"  // String[]: files a disc sheet loads, as the sheet spells them, or an arcade set's parent/BIOS sets beside it (<set>.zip|7z, lowercase)
         const val EXTRA_COMPANION_URIS = "companion_uris"    // String[]: their content URIs, same order
         const val EXTRA_DISCS = "discs"                      // String[]: a loose multi-disc set's discs in order, the content first (DiscSets)

@@ -1,5 +1,16 @@
 # TODO list
 
+## 99 save-state slots (save-slots): device checks owed
+
+- [ ] In-game menu: LEFT/RIGHT and swipes step through slots 1-99; the dot page and its arrows follow across page
+      edges and the wrap; the top strip reads "Slot N" (with the date when saved) on portrait, the Flip and the Fold split.
+- [ ] Save and Load on a slot past 8, from the menu, the Save state / Load state shortcuts and the dual-screen panel
+      strip; Home's Continue resumes it with its picture.
+- [ ] Device Sync to the Brick with the last slot past 8: the files arrive, the Brick's 8 slots are untouched, Resume
+      there starts fresh.
+- [ ] Import of a handheld export with slots 1-8 taken: the state lands in slot 9 with its picture.
+- [ ] Docs (nx-redux-docs): 99 slots on the phone; slots 9-99 are phone-only.
+
 ## Layout panel and Art types (feat/carousel-art-types): checks and follow-ups owed
 
 - [ ] Device checks: Fold cover and inner, two screens, a tablet, an upright phone's Landscape Grid, and migration from
